@@ -1,5 +1,45 @@
 [
     {
+        "nombre": "Tetsuryou Meet With Tetsudou Musume",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4486.jpg",
+        "link": "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/",
+        "episodios": [
+            "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/9"
+        ]
+    },
+    {
+        "nombre": "Hyouken No Majutsushi Ga Sekai Wo Suberu Ii",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4487.jpg",
+        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
+        "episodios": [
+            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/9"
+        ]
+    },
+    {
+        "nombre": "Tsuihou Sareta Tensei Juukishi Wa Game Chishiki De Musou Suru",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4375.jpg",
+        "link": "https://animeav1.com/media/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/",
+        "episodios": [
+            "https://animeav1.com/media/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/23"
+        ]
+    },
+    {
+        "nombre": "Koori No Jouheki 2Nd Season",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4445.jpg",
+        "link": "https://animeav1.com/media/koori-no-jouheki-2nd-season/",
+        "episodios": [
+            "https://animeav1.com/media/koori-no-jouheki-2nd-season/10"
+        ]
+    },
+    {
         "nombre": "Fx Senshi Kurumi Chan",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -160,46 +200,6 @@
         ]
     },
     {
-        "nombre": "Kyouran Reijou Nia Liston Byoujaku Reijou Ni Tensei Shita Kamigoroshi No Bujin No Karei Naru Musouroku",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4475.jpg",
-        "link": "https://animeav1.com/media/kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku/",
-        "episodios": [
-            "https://animeav1.com/media/kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku/9"
-        ]
-    },
-    {
-        "nombre": "Mahou Shoujo Ikusei Keikaku Restart",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4474.jpg",
-        "link": "https://animeav1.com/media/mahou-shoujo-ikusei-keikaku-restart/",
-        "episodios": [
-            "https://animeav1.com/media/mahou-shoujo-ikusei-keikaku-restart/9"
-        ]
-    },
-    {
-        "nombre": "Shiotaiou No Satou San Ga Ore Ni Dake Amai",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4476.jpg",
-        "link": "https://animeav1.com/media/shiotaiou-no-satou-san-ga-ore-ni-dake-amai/",
-        "episodios": [
-            "https://animeav1.com/media/shiotaiou-no-satou-san-ga-ore-ni-dake-amai/9"
-        ]
-    },
-    {
-        "nombre": "Tensei Goblin Dakedo Shitsumon Aru",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4471.jpg",
-        "link": "https://animeav1.com/media/tensei-goblin-dakedo-shitsumon-aru/",
-        "episodios": [
-            "https://animeav1.com/media/tensei-goblin-dakedo-shitsumon-aru/9"
-        ]
-    },
-    {
         "nombre": "Fool Night",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -317,26 +317,6 @@
         "link": "https://animeav1.com/media/toaru-anbu-no-item/",
         "episodios": [
             "https://animeav1.com/media/toaru-anbu-no-item"
-        ]
-    },
-    {
-        "nombre": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4487.jpg",
-        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
-        "episodios": [
-            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii"
-        ]
-    },
-    {
-        "nombre": "Tetsuryou! Meet with Tetsudou Musume",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4486.jpg",
-        "link": "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/",
-        "episodios": [
-            "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume"
         ]
     }
 ]
