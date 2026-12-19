@@ -1,5 +1,25 @@
 [
     {
+        "nombre": "Keroro Gunsou",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4449.jpg",
+        "link": "https://animeav1.com/media/keroro-gunsou/",
+        "episodios": [
+            "https://animeav1.com/media/keroro-gunsou/12"
+        ]
+    },
+    {
+        "nombre": "Tokyo Revengers Santen Sensou Hen",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4446.jpg",
+        "link": "https://animeav1.com/media/tokyo-revengers-santen-sensou-hen/",
+        "episodios": [
+            "https://animeav1.com/media/tokyo-revengers-santen-sensou-hen/12"
+        ]
+    },
+    {
         "nombre": "Uchi No Otouto Domo Ga Sumimasen",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -180,26 +200,6 @@
         ]
     },
     {
-        "nombre": "Dark Machine The Animation",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4497.jpg",
-        "link": "https://animeav1.com/media/dark-machine-the-animation/",
-        "episodios": [
-            "https://animeav1.com/media/dark-machine-the-animation/10"
-        ]
-    },
-    {
-        "nombre": "Sora Wa Akai Kawa No Hotori",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4412.jpg",
-        "link": "https://animeav1.com/media/sora-wa-akai-kawa-no-hotori/",
-        "episodios": [
-            "https://animeav1.com/media/sora-wa-akai-kawa-no-hotori/24"
-        ]
-    },
-    {
         "nombre": "Fool Night",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -227,6 +227,16 @@
         "link": "https://animeav1.com/media/cyberpunk-edgerunners-2/",
         "episodios": [
             "https://animeav1.com/media/cyberpunk-edgerunners-2"
+        ]
+    },
+    {
+        "nombre": "Dark Machine: The Animation",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4497.jpg",
+        "link": "https://animeav1.com/media/dark-machine-the-animation/",
+        "episodios": [
+            "https://animeav1.com/media/dark-machine-the-animation"
         ]
     },
     {
