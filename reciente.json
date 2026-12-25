@@ -1,5 +1,15 @@
 [
     {
+        "nombre": "Hyouken No Majutsushi Ga Sekai Wo Suberu Ii",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4487.jpg",
+        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
+        "episodios": [
+            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/12"
+        ]
+    },
+    {
         "nombre": "Tetsuryou Meet With Tetsudou Musume",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -170,16 +180,6 @@
         ]
     },
     {
-        "nombre": "Shiotaiou No Satou San Ga Ore Ni Dake Amai",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4476.jpg",
-        "link": "https://animeav1.com/media/shiotaiou-no-satou-san-ga-ore-ni-dake-amai/",
-        "episodios": [
-            "https://animeav1.com/media/shiotaiou-no-satou-san-ga-ore-ni-dake-amai/12"
-        ]
-    },
-    {
         "nombre": "Fool Night",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -297,16 +297,6 @@
         "link": "https://animeav1.com/media/toaru-anbu-no-item/",
         "episodios": [
             "https://animeav1.com/media/toaru-anbu-no-item"
-        ]
-    },
-    {
-        "nombre": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4487.jpg",
-        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
-        "episodios": [
-            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii"
         ]
     },
     {
