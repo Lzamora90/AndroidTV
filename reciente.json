@@ -1,5 +1,45 @@
 [
     {
+        "nombre": "Tokyo Revengers Santen Sensou Hen",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4446.jpg",
+        "link": "https://animeav1.com/media/tokyo-revengers-santen-sensou-hen/",
+        "episodios": [
+            "https://animeav1.com/media/tokyo-revengers-santen-sensou-hen/13"
+        ]
+    },
+    {
+        "nombre": "Hotaru No Yomeiri",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4489.jpg",
+        "link": "https://animeav1.com/media/hotaru-no-yomeiri/",
+        "episodios": [
+            "https://animeav1.com/media/hotaru-no-yomeiri/12"
+        ]
+    },
+    {
+        "nombre": "Toaru Anbu No Item",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4488.jpg",
+        "link": "https://animeav1.com/media/toaru-anbu-no-item/",
+        "episodios": [
+            "https://animeav1.com/media/toaru-anbu-no-item/11"
+        ]
+    },
+    {
+        "nombre": "Demons Crest",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4500.jpg",
+        "link": "https://animeav1.com/media/demons-crest/",
+        "episodios": [
+            "https://animeav1.com/media/demons-crest/9"
+        ]
+    },
+    {
         "nombre": "Hyouken No Majutsushi Ga Sekai Wo Suberu Ii",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -140,46 +180,6 @@
         ]
     },
     {
-        "nombre": "Battle Spirits Re Zekkai No Kuu",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4479.jpg",
-        "link": "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu/",
-        "episodios": [
-            "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu/11"
-        ]
-    },
-    {
-        "nombre": "Gensou Suikoden",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4459.jpg",
-        "link": "https://animeav1.com/media/gensou-suikoden/",
-        "episodios": [
-            "https://animeav1.com/media/gensou-suikoden/12"
-        ]
-    },
-    {
-        "nombre": "Choujun Choujou Senpai",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4478.jpg",
-        "link": "https://animeav1.com/media/choujun-choujou-senpai/",
-        "episodios": [
-            "https://animeav1.com/media/choujun-choujou-senpai/12"
-        ]
-    },
-    {
-        "nombre": "Kyouran Reijou Nia Liston Byoujaku Reijou Ni Tensei Shita Kamigoroshi No Bujin No Karei Naru Musouroku",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4475.jpg",
-        "link": "https://animeav1.com/media/kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku/",
-        "episodios": [
-            "https://animeav1.com/media/kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku/12"
-        ]
-    },
-    {
         "nombre": "Fool Night",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -187,16 +187,6 @@
         "link": "https://animeav1.com/media/fool-night/",
         "episodios": [
             "https://animeav1.com/media/fool-night"
-        ]
-    },
-    {
-        "nombre": "Demons' Crest",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4500.jpg",
-        "link": "https://animeav1.com/media/demons-crest/",
-        "episodios": [
-            "https://animeav1.com/media/demons-crest"
         ]
     },
     {
@@ -277,26 +267,6 @@
         "link": "https://animeav1.com/media/shuiro-no-kamen/",
         "episodios": [
             "https://animeav1.com/media/shuiro-no-kamen"
-        ]
-    },
-    {
-        "nombre": "Hotaru no Yomeiri",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4489.jpg",
-        "link": "https://animeav1.com/media/hotaru-no-yomeiri/",
-        "episodios": [
-            "https://animeav1.com/media/hotaru-no-yomeiri"
-        ]
-    },
-    {
-        "nombre": "Toaru Anbu no Item",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4488.jpg",
-        "link": "https://animeav1.com/media/toaru-anbu-no-item/",
-        "episodios": [
-            "https://animeav1.com/media/toaru-anbu-no-item"
         ]
     },
     {
