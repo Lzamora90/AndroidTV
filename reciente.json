@@ -1,5 +1,45 @@
 [
     {
+        "nombre": "Black Clover 2Nd Season",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4454.jpg",
+        "link": "https://animeav1.com/media/black-clover-2nd-season/",
+        "episodios": [
+            "https://animeav1.com/media/black-clover-2nd-season/13"
+        ]
+    },
+    {
+        "nombre": "Marronnier Oukoku No Shichinin No Kishi",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4457.jpg",
+        "link": "https://animeav1.com/media/marronnier-oukoku-no-shichinin-no-kishi/",
+        "episodios": [
+            "https://animeav1.com/media/marronnier-oukoku-no-shichinin-no-kishi/12"
+        ]
+    },
+    {
+        "nombre": "Zombie Sagashitemasu",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4455.jpg",
+        "link": "https://animeav1.com/media/zombie-sagashitemasu/",
+        "episodios": [
+            "https://animeav1.com/media/zombie-sagashitemasu/12"
+        ]
+    },
+    {
+        "nombre": "Shuiro No Kamen",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4490.jpg",
+        "link": "https://animeav1.com/media/shuiro-no-kamen/",
+        "episodios": [
+            "https://animeav1.com/media/shuiro-no-kamen/12"
+        ]
+    },
+    {
         "nombre": "Tokyo Revengers Santen Sensou Hen",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -140,46 +180,6 @@
         ]
     },
     {
-        "nombre": "Sasaki To Pii Chan Season 2",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4481.jpg",
-        "link": "https://animeav1.com/media/sasaki-to-pii-chan-season-2/",
-        "episodios": [
-            "https://animeav1.com/media/sasaki-to-pii-chan-season-2/12"
-        ]
-    },
-    {
-        "nombre": "Dark Machine The Animation",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4497.jpg",
-        "link": "https://animeav1.com/media/dark-machine-the-animation/",
-        "episodios": [
-            "https://animeav1.com/media/dark-machine-the-animation/11"
-        ]
-    },
-    {
-        "nombre": "Chitose Kun Wa Ramune Bin No Naka Part 2",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4496.jpg",
-        "link": "https://animeav1.com/media/chitose-kun-wa-ramune-bin-no-naka-part-2/",
-        "episodios": [
-            "https://animeav1.com/media/chitose-kun-wa-ramune-bin-no-naka-part-2/11"
-        ]
-    },
-    {
-        "nombre": "Tsuihou Sareta Cheat Fuyo Majutsushi Wa Kimama Na Second Life Wo Ouka Suru Ore Wa Buki Dake Ja Naku Arayuru Mono Ni Kyouka Point Wo Fuyo Dekiru Shi Ore No Ishi De Itsudemo Kouka Wo Kaijo Dekiru Kedo Nokotta Hitotachi Daijoubu",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4477.jpg",
-        "link": "https://animeav1.com/media/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu/",
-        "episodios": [
-            "https://animeav1.com/media/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu/12"
-        ]
-    },
-    {
         "nombre": "Fool Night",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -207,6 +207,26 @@
         "link": "https://animeav1.com/media/cyberpunk-edgerunners-2/",
         "episodios": [
             "https://animeav1.com/media/cyberpunk-edgerunners-2"
+        ]
+    },
+    {
+        "nombre": "Dark Machine: The Animation",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4497.jpg",
+        "link": "https://animeav1.com/media/dark-machine-the-animation/",
+        "episodios": [
+            "https://animeav1.com/media/dark-machine-the-animation"
+        ]
+    },
+    {
+        "nombre": "Chitose-kun wa Ramune Bin no Naka Part 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4496.jpg",
+        "link": "https://animeav1.com/media/chitose-kun-wa-ramune-bin-no-naka-part-2/",
+        "episodios": [
+            "https://animeav1.com/media/chitose-kun-wa-ramune-bin-no-naka-part-2"
         ]
     },
     {
@@ -257,16 +277,6 @@
         "link": "https://animeav1.com/media/kyoufu-collector/",
         "episodios": [
             "https://animeav1.com/media/kyoufu-collector"
-        ]
-    },
-    {
-        "nombre": "Shuiro no Kamen",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4490.jpg",
-        "link": "https://animeav1.com/media/shuiro-no-kamen/",
-        "episodios": [
-            "https://animeav1.com/media/shuiro-no-kamen"
         ]
     },
     {
