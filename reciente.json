@@ -1,5 +1,85 @@
 [
     {
+        "nombre": "Hotel Inhumans 2Nd Season",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4467.jpg",
+        "link": "https://animeav1.com/media/hotel-inhumans-2nd-season/",
+        "episodios": [
+            "https://animeav1.com/media/hotel-inhumans-2nd-season/13"
+        ]
+    },
+    {
+        "nombre": "Dragon Ball Super Beerus",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4495.jpg",
+        "link": "https://animeav1.com/media/dragon-ball-super-beerus/",
+        "episodios": [
+            "https://animeav1.com/media/dragon-ball-super-beerus/12"
+        ]
+    },
+    {
+        "nombre": "Shinja Zero No Megami Sama To Hajimeru Isekai Kouryaku",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4494.jpg",
+        "link": "https://animeav1.com/media/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/",
+        "episodios": [
+            "https://animeav1.com/media/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/12"
+        ]
+    },
+    {
+        "nombre": "Mezametara Saikyou Soubi To Uchuusenmochi Datta Node Ikkodate Mezashite Youhei Toshite Jiyuu Ni Ikitai",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4465.jpg",
+        "link": "https://animeav1.com/media/mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai/",
+        "episodios": [
+            "https://animeav1.com/media/mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai/13"
+        ]
+    },
+    {
+        "nombre": "Spirit Circle",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4503.jpg",
+        "link": "https://animeav1.com/media/spirit-circle/",
+        "episodios": [
+            "https://animeav1.com/media/spirit-circle/7"
+        ]
+    },
+    {
+        "nombre": "Diamond No Ace Act Ii Second Season Part 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4493.jpg",
+        "link": "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2/",
+        "episodios": [
+            "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2/12"
+        ]
+    },
+    {
+        "nombre": "Yozakura San Chi No Daisakusen 2Nd Season Part 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4492.jpg",
+        "link": "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/",
+        "episodios": [
+            "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/12"
+        ]
+    },
+    {
+        "nombre": "Ao No Hako Season 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4461.jpg",
+        "link": "https://animeav1.com/media/ao-no-hako-season-2/",
+        "episodios": [
+            "https://animeav1.com/media/ao-no-hako-season-2/12"
+        ]
+    },
+    {
         "nombre": "Seitokai Ni Mo Ana Wa Aru",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -60,123 +140,13 @@
         ]
     },
     {
-        "nombre": "Tokyo Revengers Santen Sensou Hen",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4446.jpg",
-        "link": "https://animeav1.com/media/tokyo-revengers-santen-sensou-hen/",
-        "episodios": [
-            "https://animeav1.com/media/tokyo-revengers-santen-sensou-hen/13"
-        ]
-    },
-    {
-        "nombre": "Hotaru No Yomeiri",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4489.jpg",
-        "link": "https://animeav1.com/media/hotaru-no-yomeiri/",
-        "episodios": [
-            "https://animeav1.com/media/hotaru-no-yomeiri/12"
-        ]
-    },
-    {
-        "nombre": "Toaru Anbu No Item",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4488.jpg",
-        "link": "https://animeav1.com/media/toaru-anbu-no-item/",
-        "episodios": [
-            "https://animeav1.com/media/toaru-anbu-no-item/11"
-        ]
-    },
-    {
-        "nombre": "Demons Crest",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4500.jpg",
-        "link": "https://animeav1.com/media/demons-crest/",
-        "episodios": [
-            "https://animeav1.com/media/demons-crest/9"
-        ]
-    },
-    {
-        "nombre": "Hyouken No Majutsushi Ga Sekai Wo Suberu Ii",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4487.jpg",
-        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
-        "episodios": [
-            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/12"
-        ]
-    },
-    {
-        "nombre": "Tetsuryou Meet With Tetsudou Musume",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4486.jpg",
-        "link": "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/",
-        "episodios": [
-            "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/12"
-        ]
-    },
-    {
         "nombre": "Grotesqqque",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4502.jpg",
+        "imagen": "https://cdn.animeav1.com/covers/4502.jpg",
         "link": "https://animeav1.com/media/grotesqqque/",
         "episodios": [
-            "https://animeav1.com/media/grotesqqque/3"
-        ]
-    },
-    {
-        "nombre": "Tsuihou Sareta Tensei Juukishi Wa Game Chishiki De Musou Suru",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4375.jpg",
-        "link": "https://animeav1.com/media/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/",
-        "episodios": [
-            "https://animeav1.com/media/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/26"
-        ]
-    },
-    {
-        "nombre": "Koori No Jouheki 2Nd Season",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4445.jpg",
-        "link": "https://animeav1.com/media/koori-no-jouheki-2nd-season/",
-        "episodios": [
-            "https://animeav1.com/media/koori-no-jouheki-2nd-season/13"
-        ]
-    },
-    {
-        "nombre": "Kikansha No Mahou Wa Tokubetsu Desu 2Nd Season",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4485.jpg",
-        "link": "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season/",
-        "episodios": [
-            "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season/12"
-        ]
-    },
-    {
-        "nombre": "Juuou Mujin Dandivine",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4484.jpg",
-        "link": "https://animeav1.com/media/juuou-mujin-dandivine/",
-        "episodios": [
-            "https://animeav1.com/media/juuou-mujin-dandivine/12"
-        ]
-    },
-    {
-        "nombre": "Shin Tennis No Oujisama U 17 World Cup Kesshou Member Ketteisen",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4443.jpg",
-        "link": "https://animeav1.com/media/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen/",
-        "episodios": [
-            "https://animeav1.com/media/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen/13"
+            "https://animeav1.com/media/grotesqqque"
         ]
     },
     {
@@ -187,6 +157,16 @@
         "link": "https://animeav1.com/media/fool-night/",
         "episodios": [
             "https://animeav1.com/media/fool-night"
+        ]
+    },
+    {
+        "nombre": "Demons' Crest",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4500.jpg",
+        "link": "https://animeav1.com/media/demons-crest/",
+        "episodios": [
+            "https://animeav1.com/media/demons-crest"
         ]
     },
     {
@@ -230,53 +210,63 @@
         ]
     },
     {
-        "nombre": "Dragon Ball Super: Beerus",
+        "nombre": "Hotaru no Yomeiri",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4495.jpg",
-        "link": "https://animeav1.com/media/dragon-ball-super-beerus/",
+        "imagen": "https://cdn.animeav1.com/covers/4489.jpg",
+        "link": "https://animeav1.com/media/hotaru-no-yomeiri/",
         "episodios": [
-            "https://animeav1.com/media/dragon-ball-super-beerus"
+            "https://animeav1.com/media/hotaru-no-yomeiri"
         ]
     },
     {
-        "nombre": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+        "nombre": "Toaru Anbu no Item",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4494.jpg",
-        "link": "https://animeav1.com/media/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/",
+        "imagen": "https://cdn.animeav1.com/covers/4488.jpg",
+        "link": "https://animeav1.com/media/toaru-anbu-no-item/",
         "episodios": [
-            "https://animeav1.com/media/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku"
+            "https://animeav1.com/media/toaru-anbu-no-item"
         ]
     },
     {
-        "nombre": "Diamond no Ace: Act II Second Season Part 2",
+        "nombre": "Hyouken no Majutsushi ga Sekai wo Suberu II",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4493.jpg",
-        "link": "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2/",
+        "imagen": "https://cdn.animeav1.com/covers/4487.jpg",
+        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
         "episodios": [
-            "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2"
+            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii"
         ]
     },
     {
-        "nombre": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+        "nombre": "Tetsuryou! Meet with Tetsudou Musume",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4492.jpg",
-        "link": "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/",
+        "imagen": "https://cdn.animeav1.com/covers/4486.jpg",
+        "link": "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/",
         "episodios": [
-            "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2"
+            "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume"
         ]
     },
     {
-        "nombre": "Magic Knight Rayearth (2026)",
+        "nombre": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4483.jpg",
-        "link": "https://animeav1.com/media/magic-knight-rayearth-2026/",
+        "imagen": "https://cdn.animeav1.com/covers/4485.jpg",
+        "link": "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season/",
         "episodios": [
-            "https://animeav1.com/media/magic-knight-rayearth-2026"
+            "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season"
+        ]
+    },
+    {
+        "nombre": "Juuou Mujin Dandivine",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4484.jpg",
+        "link": "https://animeav1.com/media/juuou-mujin-dandivine/",
+        "episodios": [
+            "https://animeav1.com/media/juuou-mujin-dandivine"
         ]
     }
 ]
