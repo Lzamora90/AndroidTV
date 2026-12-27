@@ -1,5 +1,25 @@
 [
     {
+        "nombre": "Seitokai Ni Mo Ana Wa Aru",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4460.jpg",
+        "link": "https://animeav1.com/media/seitokai-ni-mo-ana-wa-aru/",
+        "episodios": [
+            "https://animeav1.com/media/seitokai-ni-mo-ana-wa-aru/12"
+        ]
+    },
+    {
+        "nombre": "Kyoufu Collector",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4491.jpg",
+        "link": "https://animeav1.com/media/kyoufu-collector/",
+        "episodios": [
+            "https://animeav1.com/media/kyoufu-collector/12"
+        ]
+    },
+    {
         "nombre": "Black Clover 2Nd Season",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -160,26 +180,6 @@
         ]
     },
     {
-        "nombre": "Tantei Wa Mou Shindeiru Season 2",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4480.jpg",
-        "link": "https://animeav1.com/media/tantei-wa-mou-shindeiru-season-2/",
-        "episodios": [
-            "https://animeav1.com/media/tantei-wa-mou-shindeiru-season-2/12"
-        ]
-    },
-    {
-        "nombre": "Sekai Saikyou No Majo Hajimemashita",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4482.jpg",
-        "link": "https://animeav1.com/media/sekai-saikyou-no-majo-hajimemashita/",
-        "episodios": [
-            "https://animeav1.com/media/sekai-saikyou-no-majo-hajimemashita/12"
-        ]
-    },
-    {
         "nombre": "Fool Night",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -267,16 +267,6 @@
         "link": "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/",
         "episodios": [
             "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2"
-        ]
-    },
-    {
-        "nombre": "Kyoufu Collector",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4491.jpg",
-        "link": "https://animeav1.com/media/kyoufu-collector/",
-        "episodios": [
-            "https://animeav1.com/media/kyoufu-collector"
         ]
     },
     {
