@@ -1,5 +1,15 @@
 [
     {
+        "nombre": "Psyren",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4473.jpg",
+        "link": "https://animeav1.com/media/psyren/",
+        "episodios": [
+            "https://animeav1.com/media/psyren/10"
+        ]
+    },
+    {
         "nombre": "Hotel Inhumans 2Nd Season",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -130,16 +140,6 @@
         ]
     },
     {
-        "nombre": "Shuiro No Kamen",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4490.jpg",
-        "link": "https://animeav1.com/media/shuiro-no-kamen/",
-        "episodios": [
-            "https://animeav1.com/media/shuiro-no-kamen/12"
-        ]
-    },
-    {
         "nombre": "Grotesqqque",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -207,6 +207,16 @@
         "link": "https://animeav1.com/media/chitose-kun-wa-ramune-bin-no-naka-part-2/",
         "episodios": [
             "https://animeav1.com/media/chitose-kun-wa-ramune-bin-no-naka-part-2"
+        ]
+    },
+    {
+        "nombre": "Shuiro no Kamen",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4490.jpg",
+        "link": "https://animeav1.com/media/shuiro-no-kamen/",
+        "episodios": [
+            "https://animeav1.com/media/shuiro-no-kamen"
         ]
     },
     {
