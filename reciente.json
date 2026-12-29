@@ -1,5 +1,25 @@
 [
     {
+        "nombre": "Disney Twisted Wonderland The Animation Episode Of Savanaclaw",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4504.jpg",
+        "link": "https://animeav1.com/media/disney-twisted-wonderland-the-animation-episode-of-savanaclaw/",
+        "episodios": [
+            "https://animeav1.com/media/disney-twisted-wonderland-the-animation-episode-of-savanaclaw/1"
+        ]
+    },
+    {
+        "nombre": "Battle Spirits Re Zekkai No Kuu",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4479.jpg",
+        "link": "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu/",
+        "episodios": [
+            "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu/12"
+        ]
+    },
+    {
         "nombre": "Psyren",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -117,26 +137,6 @@
         "link": "https://animeav1.com/media/black-clover-2nd-season/",
         "episodios": [
             "https://animeav1.com/media/black-clover-2nd-season/13"
-        ]
-    },
-    {
-        "nombre": "Marronnier Oukoku No Shichinin No Kishi",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4457.jpg",
-        "link": "https://animeav1.com/media/marronnier-oukoku-no-shichinin-no-kishi/",
-        "episodios": [
-            "https://animeav1.com/media/marronnier-oukoku-no-shichinin-no-kishi/12"
-        ]
-    },
-    {
-        "nombre": "Zombie Sagashitemasu",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4455.jpg",
-        "link": "https://animeav1.com/media/zombie-sagashitemasu/",
-        "episodios": [
-            "https://animeav1.com/media/zombie-sagashitemasu/12"
         ]
     },
     {
@@ -267,16 +267,6 @@
         "link": "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season/",
         "episodios": [
             "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season"
-        ]
-    },
-    {
-        "nombre": "Juuou Mujin Dandivine",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4484.jpg",
-        "link": "https://animeav1.com/media/juuou-mujin-dandivine/",
-        "episodios": [
-            "https://animeav1.com/media/juuou-mujin-dandivine"
         ]
     }
 ]
