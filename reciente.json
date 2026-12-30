@@ -1,12 +1,32 @@
 [
     {
+        "nombre": "Majutsu Wo Kiwamete Tabi Ni Deta Tensei Elf Moteamashita Jumyou De Ikeru Densetsu To Naru",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4505.jpg",
+        "link": "https://animeav1.com/media/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru/",
+        "episodios": [
+            "https://animeav1.com/media/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru/1"
+        ]
+    },
+    {
+        "nombre": "Tantei Wa Mou Shindeiru Season 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4480.jpg",
+        "link": "https://animeav1.com/media/tantei-wa-mou-shindeiru-season-2/",
+        "episodios": [
+            "https://animeav1.com/media/tantei-wa-mou-shindeiru-season-2/13"
+        ]
+    },
+    {
         "nombre": "Disney Twisted Wonderland The Animation Episode Of Savanaclaw",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
         "imagen": "https://cdn.animeav1.com/thumbnails/4504.jpg",
         "link": "https://animeav1.com/media/disney-twisted-wonderland-the-animation-episode-of-savanaclaw/",
         "episodios": [
-            "https://animeav1.com/media/disney-twisted-wonderland-the-animation-episode-of-savanaclaw/1"
+            "https://animeav1.com/media/disney-twisted-wonderland-the-animation-episode-of-savanaclaw/2"
         ]
     },
     {
@@ -110,36 +130,6 @@
         ]
     },
     {
-        "nombre": "Seitokai Ni Mo Ana Wa Aru",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4460.jpg",
-        "link": "https://animeav1.com/media/seitokai-ni-mo-ana-wa-aru/",
-        "episodios": [
-            "https://animeav1.com/media/seitokai-ni-mo-ana-wa-aru/12"
-        ]
-    },
-    {
-        "nombre": "Kyoufu Collector",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4491.jpg",
-        "link": "https://animeav1.com/media/kyoufu-collector/",
-        "episodios": [
-            "https://animeav1.com/media/kyoufu-collector/12"
-        ]
-    },
-    {
-        "nombre": "Black Clover 2Nd Season",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4454.jpg",
-        "link": "https://animeav1.com/media/black-clover-2nd-season/",
-        "episodios": [
-            "https://animeav1.com/media/black-clover-2nd-season/13"
-        ]
-    },
-    {
         "nombre": "Grotesqqque",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -210,6 +200,16 @@
         ]
     },
     {
+        "nombre": "Kyoufu Collector",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4491.jpg",
+        "link": "https://animeav1.com/media/kyoufu-collector/",
+        "episodios": [
+            "https://animeav1.com/media/kyoufu-collector"
+        ]
+    },
+    {
         "nombre": "Shuiro no Kamen",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -257,16 +257,6 @@
         "link": "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/",
         "episodios": [
             "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume"
-        ]
-    },
-    {
-        "nombre": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4485.jpg",
-        "link": "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season/",
-        "episodios": [
-            "https://animeav1.com/media/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season"
         ]
     }
 ]
