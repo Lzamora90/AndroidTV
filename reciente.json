@@ -1,5 +1,25 @@
 [
     {
+        "nombre": "Sudachi No Maoujou",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4507.jpg",
+        "link": "https://animeav1.com/media/sudachi-no-maoujou/",
+        "episodios": [
+            "https://animeav1.com/media/sudachi-no-maoujou/1"
+        ]
+    },
+    {
+        "nombre": "Monogatari Series Off Monster Season Wazamonogatari Karen Ogre",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4506.jpg",
+        "link": "https://animeav1.com/media/monogatari-series-off-monster-season-wazamonogatari-karen-ogre/",
+        "episodios": [
+            "https://animeav1.com/media/monogatari-series-off-monster-season-wazamonogatari-karen-ogre/2"
+        ]
+    },
+    {
         "nombre": "Majutsu Wo Kiwamete Tabi Ni Deta Tensei Elf Moteamashita Jumyou De Ikeru Densetsu To Naru",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -100,36 +120,6 @@
         ]
     },
     {
-        "nombre": "Diamond No Ace Act Ii Second Season Part 2",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4493.jpg",
-        "link": "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2/",
-        "episodios": [
-            "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2/12"
-        ]
-    },
-    {
-        "nombre": "Yozakura San Chi No Daisakusen 2Nd Season Part 2",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4492.jpg",
-        "link": "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/",
-        "episodios": [
-            "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/12"
-        ]
-    },
-    {
-        "nombre": "Ao No Hako Season 2",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/thumbnails/4461.jpg",
-        "link": "https://animeav1.com/media/ao-no-hako-season-2/",
-        "episodios": [
-            "https://animeav1.com/media/ao-no-hako-season-2/12"
-        ]
-    },
-    {
         "nombre": "Grotesqqque",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -200,6 +190,26 @@
         ]
     },
     {
+        "nombre": "Diamond no Ace: Act II Second Season Part 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4493.jpg",
+        "link": "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2/",
+        "episodios": [
+            "https://animeav1.com/media/diamond-no-ace-act-ii-second-season-part-2"
+        ]
+    },
+    {
+        "nombre": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4492.jpg",
+        "link": "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2/",
+        "episodios": [
+            "https://animeav1.com/media/yozakura-san-chi-no-daisakusen-2nd-season-part-2"
+        ]
+    },
+    {
         "nombre": "Kyoufu Collector",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -237,26 +247,6 @@
         "link": "https://animeav1.com/media/toaru-anbu-no-item/",
         "episodios": [
             "https://animeav1.com/media/toaru-anbu-no-item"
-        ]
-    },
-    {
-        "nombre": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4487.jpg",
-        "link": "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii/",
-        "episodios": [
-            "https://animeav1.com/media/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii"
-        ]
-    },
-    {
-        "nombre": "Tetsuryou! Meet with Tetsudou Musume",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4486.jpg",
-        "link": "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume/",
-        "episodios": [
-            "https://animeav1.com/media/tetsuryou-meet-with-tetsudou-musume"
         ]
     }
 ]
