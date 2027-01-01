@@ -1,5 +1,25 @@
 [
     {
+        "nombre": "Odebu Akujo Ni Tensei Shitara Nazeka Last Boss Oujisama Ni Shuuchaku Sareteimasu",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4508.jpg",
+        "link": "https://animeav1.com/media/odebu-akujo-ni-tensei-shitara-nazeka-last-boss-oujisama-ni-shuuchaku-sareteimasu/",
+        "episodios": [
+            "https://animeav1.com/media/odebu-akujo-ni-tensei-shitara-nazeka-last-boss-oujisama-ni-shuuchaku-sareteimasu/1"
+        ]
+    },
+    {
+        "nombre": "Demons Crest",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4500.jpg",
+        "link": "https://animeav1.com/media/demons-crest/",
+        "episodios": [
+            "https://animeav1.com/media/demons-crest/10"
+        ]
+    },
+    {
         "nombre": "Sudachi No Maoujou",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -120,6 +140,16 @@
         ]
     },
     {
+        "nombre": "Shin Oishinbo",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/covers/4509.jpg",
+        "link": "https://animeav1.com/media/shin-oishinbo/",
+        "episodios": [
+            "https://animeav1.com/media/shin-oishinbo"
+        ]
+    },
+    {
         "nombre": "Grotesqqque",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -137,16 +167,6 @@
         "link": "https://animeav1.com/media/fool-night/",
         "episodios": [
             "https://animeav1.com/media/fool-night"
-        ]
-    },
-    {
-        "nombre": "Demons' Crest",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4500.jpg",
-        "link": "https://animeav1.com/media/demons-crest/",
-        "episodios": [
-            "https://animeav1.com/media/demons-crest"
         ]
     },
     {
@@ -227,26 +247,6 @@
         "link": "https://animeav1.com/media/shuiro-no-kamen/",
         "episodios": [
             "https://animeav1.com/media/shuiro-no-kamen"
-        ]
-    },
-    {
-        "nombre": "Hotaru no Yomeiri",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4489.jpg",
-        "link": "https://animeav1.com/media/hotaru-no-yomeiri/",
-        "episodios": [
-            "https://animeav1.com/media/hotaru-no-yomeiri"
-        ]
-    },
-    {
-        "nombre": "Toaru Anbu no Item",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4488.jpg",
-        "link": "https://animeav1.com/media/toaru-anbu-no-item/",
-        "episodios": [
-            "https://animeav1.com/media/toaru-anbu-no-item"
         ]
     }
 ]
