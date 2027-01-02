@@ -1,5 +1,15 @@
 [
     {
+        "nombre": "Neko To Ryuu 2Nd Season",
+        "sinopsis": "Sin descripción disponible.",
+        "genero": "",
+        "imagen": "https://cdn.animeav1.com/thumbnails/4510.jpg",
+        "link": "https://animeav1.com/media/neko-to-ryuu-2nd-season/",
+        "episodios": [
+            "https://animeav1.com/media/neko-to-ryuu-2nd-season/1"
+        ]
+    },
+    {
         "nombre": "Odebu Akujo Ni Tensei Shitara Nazeka Last Boss Oujisama Ni Shuuchaku Sareteimasu",
         "sinopsis": "Sin descripción disponible.",
         "genero": "",
@@ -237,16 +247,6 @@
         "link": "https://animeav1.com/media/kyoufu-collector/",
         "episodios": [
             "https://animeav1.com/media/kyoufu-collector"
-        ]
-    },
-    {
-        "nombre": "Shuiro no Kamen",
-        "sinopsis": "Sin descripción disponible.",
-        "genero": "",
-        "imagen": "https://cdn.animeav1.com/covers/4490.jpg",
-        "link": "https://animeav1.com/media/shuiro-no-kamen/",
-        "episodios": [
-            "https://animeav1.com/media/shuiro-no-kamen"
         ]
     }
 ]
